@@ -1,0 +1,2 @@
+SmartClean: copia index.html y la carpeta assets completa a tu repositorio.
+Los videos se han extraído del HTML sin re-codificarlos. El apartado Clima mundial usa Open-Meteo (sin API key) y permite consultar El Guabo por defecto, otras ciudades y ubicación actual.
